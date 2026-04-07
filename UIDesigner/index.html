@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeKinda UI</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">CodeKinda</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Design That Feels As Good As It Looks</h2>
+    <p>
+      We craft modern, intuitive, and visually stunning user experiences 
+      for brands that want to stand out.
+    </p>
+    <a href="#contact" class="btn">Start a Project</a>
+  </div>
+</section>
+
+<section id="about" class="about glass">
+  <h2>Who We Are</h2>
+  <p>
+    At CodeKinda, we specialize in UI/UX design that blends creativity with usability.
+    We design interfaces that are not just beautiful — but meaningful and user-focused.
+  </p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s Work Together</h2>
+
+  <form id="contact-form" class="glass">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="email" name="user_email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Tell us about your project..." required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="contact-links">
+    <a href="https://wa.me/2347047164748" target="_blank">WhatsApp</a>
+    <a href="mailto:thelordofapps@gmail.com">Email</a>
+    <a href="https://facebook.com/codekinda" target="_blank">Facebook</a>
+  </div>
+
+  <p id="status"></p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
