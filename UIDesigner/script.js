@@ -1,11 +1,11 @@
 (function() {
-  emailjs.init("h-HRrhv-hDtPfIxO-");
+  emailjs.init("h-xxxxxxxxxxxxxxxxxxxxxxxxxxxxx-");
 })();
 
 document.getElementById("contact-form").addEventListener("submit", function(e) {
   e.preventDefault();
 
-  emailjs.sendForm("service_j7smipm", "template_q0dv58w", this)
+  emailjs.sendForm("service_xxxxxxxx", "template_xxxxxxxxx", this)
     .then((response) => {
       console.log("SUCCESS!", response);
       document.getElementById("status").innerText = "Message sent successfully!";
